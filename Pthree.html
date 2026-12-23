@@ -11,70 +11,16 @@
     />
     <link rel="shortcut icon" href="Images/ok.png" type="image/x-icon" />
 
-    <style>
-      /* Centering content */
-      
-      body {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: 100vh;
-        margin: 0;
-        background-color: #3a65c7; /* Fixed missing semicolon */
-      }
-
-      .button {
-        display: inline-block;
-        margin-top: 20px;
-        padding: 10px 20px;
-        background: hsl(240deg 94.3% 18.8%); /* Fixed missing semicolon */
-        color: white; /* Ensures the text color is visible */
-        text-decoration: none;
-        border-radius: 5px;
-      }
-
-      .main {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-      }
-
-      .container {
-        max-width: 800px; /* Limits width */
-        width: 100%;
-        text-align: center;
-        background: white;
-        color: hsl(240deg 94.3% 18.8%);
-
-        padding: 20px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        border-radius: 8px;
-      }
-
-      h1,
-      h2,
-      h3 {
-        color: hsl(240deg 94.3% 18.8%);
-      }
-
-      ul {
-        text-align: left;
-        display: inline-block;
-      }
-
-      img {
-        max-width: 100%;
-        height: auto;
-        border: 2px solid #000000;
-        border-radius: 5px;
-      }
-    </style>
   </head>
-  <body>
+  <body class="project-page">
+    <header class="project-topbar">
+      <a class="project-topbar__brand" href="index.html">SAHIL<span>THAKUR</span></a>
+      <span class="project-topbar__label"><span class="status-dot"></span> MISSION ARCHIVE // FIELD REPORT</span>
+    </header>
     <main class="main">
       <section class="project-detail section">
         <div class="container">
+          <span class="project-detail__kicker">MISSION FILE // 03</span>
           <h1 class="section__title">AI Assistant</h1>
           <article>
             <h2>AI Assistant application</h2>
@@ -120,7 +66,7 @@
 
           </article>
 
-          <a href="index.html" class="button">Back to Home</a>
+          <a href="index.html#services" class="button"><i class='bx bx-left-arrow-alt'></i> Return to base</a>
         </div>
       </section>
     </main>

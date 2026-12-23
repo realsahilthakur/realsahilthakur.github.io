@@ -16,37 +16,43 @@
     <!--=============== CSS ===============-->
     <link rel="stylesheet" href="CSS/styles.css">
 
-    <title> Sahil Thakur </title>
+    <meta name="theme-color" content="#07111f">
+    <meta name="description" content="Sahil Thakur — cloud computing enthusiast, aspiring DevOps professional, and space geek.">
+    <title>Sahil Thakur | Cloud & DevOps</title>
 </head>
 <body>
     <!--=============== HEADER ===============-->
     <header class="header" id="header">
-        <nav class="nav container">
+        <div class="exploration-progress" role="progressbar" aria-label="Page exploration progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span class="exploration-progress__fill" id="exploration-progress"></span>
+        </div>
+        <nav class="nav container" aria-label="Mission navigation">
             <div class="nav__clock" id="clock">00:00:00</div> <!-- Added clock div -->
-            <a href="#" class="nav__logo">Journey to Being Best :)</a>
+            <a href="#home" class="nav__logo">SAHIL<span>THAKUR</span><small>// EXPLORER</small></a>
+            
 
             <div class="nav__menu">
                 <ul class="nav__list">
                     <li class="nav__item">
-                        <a href="#home" class="nav__link active-link">
+                        <a href="#home" class="nav__link active-link" aria-label="Home">
                             <i class='bx bx-home'></i>
                         </a>
                     </li>
 
                     <li class="nav__item">
-                        <a href="#skills" class="nav__link">
+                        <a href="#skills" class="nav__link" aria-label="Skills">
                             <i class='bx bx-book-heart'></i>
                         </a>
                     </li>
 
                     <li class="nav__item">
-                        <a href="#services" class="nav__link">
+                        <a href="#services" class="nav__link" aria-label="Projects">
                             <i class='bx bx-briefcase-alt'></i>
                         </a>
                     </li>
 
                     <li class="nav__item">
-                        <a href="#contact" class="nav__link">
+                        <a href="#contact" class="nav__link" aria-label="Contact">
                             <i class='bx bx-message-square-dots'></i>
                         </a>
                     </li>
@@ -62,27 +68,38 @@
         <section class="home section" id="home">
             <div class="home__container container grid">
                 <div class="home__data">
-                    <span class="home__greeting">Hello, I'm</span>
+                    <span class="home__eyebrow"><span class="status-dot"></span> MISSION CONTROL // SYSTEMS ONLINE</span>
+                    <div class="home__callsign"><i class='bx bx-crosshair'></i> PILOT PROFILE <span>·</span> EARTH SECTOR</div>
+                    <span class="home__greeting">Hello, I’m</span>
                     <h1 class="home__name">Sahil Thakur</h1>
-                    <br>
-                    <h3 class="home__education">"A Space Geek 🔭"</h3>
-                    <h3 class="home__education">🌐 Aspiring DevOps Professional | Cloud Computing Enthusiast ☁️</h3>
+                    <h2 class="home__education">Building bridges between <span>cloud</span> and code.</h2>
+                    <p class="home__description">Aspiring DevOps professional, cloud computing enthusiast, and lifelong space geek. Exploring the systems that make big ideas take off.</p>
+                    <div class="home__buttons">
+                        <a href="#services" class="button"><i class='bx bx-rocket'></i> Start exploring</a>
+                        <a href="#contact" class="button button--ghost"><i class='bx bx-radio'></i> Open comms</a>
+                    </div>
                 </div>
-                <div class="home__handle">
-                    <img src="Images/smash.png" alt="" class="home__img">
+                <div class="home__visual">
+                    <div class="orbit orbit--outer"></div>
+                    <div class="orbit orbit--inner"></div>
+                    <div class="home__handle">
+                        <img src="Images/smash.png" alt="Illustration representing Sahil Thakur" class="home__img">
+                    </div>
+                    <div class="orbit-label orbit-label--top"><i class='bx bx-cloud'></i> LOADOUT / CLOUD OPS</div>
+                    <div class="orbit-label orbit-label--bottom"><i class='bx bx-planet'></i> ORBIT / EARTH</div>
                 </div>
 
                 <div class="home__social">
-                    <a href="https://www.linkedin.com/in/realsahilthakur/" target="_blank" class="home__social-link">
+                    <a href="https://www.linkedin.com/in/realsahilthakur/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="home__social-link">
                         <i class='bx bxl-linkedin'></i>
                     </a>
 
-                    <a href="https://github.com/realsahilthakur" target="_blank" class="home__social-link">
+                    <a href="https://github.com/realsahilthakur" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="home__social-link">
                         <i class='bx bxl-github'></i>
                     </a>
                 </div>
 
-                <a href="#about" class="home__scroll">
+                <a href="#skills" class="home__scroll">
                     <i class='bx bx-mouse home__scroll-icon'></i>
                     <span class="home__scroll-name">Scroll Down</span>
                 </a>
@@ -91,7 +108,9 @@
 
         <!--=============== SKILLS ===============-->
         <section class="skills section" id="skills">
-            <h2 class="section__title">Skills</h2>
+            <span class="section__kicker">PILOT LOADOUT // ACTIVE SYSTEMS</span>
+            <h2 class="section__title">Skills & technologies</h2>
+            <p class="section__intro">The tools I use to turn ideas into reliable systems.</p>
 
             <div class="skills__container container">
                 <div class="skills__content cloud-skills">            
@@ -169,57 +188,64 @@
 
         <!--=============== PROJECTS ===============-->
         <section class="services section" id="services">
-            <span class="section__subtitle"></span>
-            <h2 class="section__title">Projects</h2>
-
+            <span class="section__kicker">MISSION SELECT // ARCHIVE</span>
+            <h2 class="section__title">Project missions</h2>
+            <p class="section__intro">Select a project file to open its full mission report.</p>
+            
             <div class="services__container container grid">
                 <div class="services__card">
+                    <span class="mission__id">MISSION // 01</span>
                     <h3 class="services__title">Plagiarism Detector</h3>
 
                     <a href="Pone.html" class="services__button">
-                        See More <i class='bx bx-right-arrow-alt services__icon'></i>
+                        Open mission <i class='bx bx-right-arrow-alt services__icon'></i>
                     </a>
                 </div>
 
                 <div class="services__card">
+                    <span class="mission__id">MISSION // 02</span>
                     <h3 class="services__title">Automated Waste Classifier </h3>
 
                     <a href="Ptwo.html" class="services__button">
-                        See More <i class='bx bx-right-arrow-alt services__icon'></i>
+                        Open mission <i class='bx bx-right-arrow-alt services__icon'></i>
                     </a>
                 </div>
 
                 <div class="services__card">
+                    <span class="mission__id">MISSION // 03</span>
                     <h3 class="services__title">AI <br> Assistant</h3>
 
                     <a href="Pthree.html" class="services__button">
-                        See More <i class='bx bx-right-arrow-alt services__icon'></i>
+                        Open mission <i class='bx bx-right-arrow-alt services__icon'></i>
                     </a>
                 </div>
 
 
                 <div class="services__card">
+                    <span class="mission__id">MISSION // 04</span>
                     <h3 class="services__title">Doctone <br> Application</h3>
 
                     <a href="Pfour.html" class="services__button">
-                        See More <i class='bx bx-right-arrow-alt services__icon'></i>
+                        Open mission <i class='bx bx-right-arrow-alt services__icon'></i>
                     </a>
                 </div>
 
                 
                 <div class="services__card">
+                    <span class="mission__id">MISSION // 05</span>
                     <h3 class="services__title">Online Book <br> Store</h3>
 
                     <a href="Pfive.html" class="services__button">
-                        See More <i class='bx bx-right-arrow-alt services__icon'></i>
+                        Open mission <i class='bx bx-right-arrow-alt services__icon'></i>
                     </a>
                 </div>
 
                 <div class="services__card">
+                    <span class="mission__id">MISSION // 06</span>
                     <h3 class="services__title">Attendance <br> Management</h3>
 
                     <a href="Psix.html" class="services__button">
-                        See More <i class='bx bx-right-arrow-alt services__icon'></i>
+                        Open mission <i class='bx bx-right-arrow-alt services__icon'></i>
                     </a>
                 </div>
             </div>
@@ -229,7 +255,7 @@
         <section class="contact section" id="contact">
             <div class="contact__container container grid">
                 <div class="contact__content">
-                    <h3 class="contact__title">Want to connect !!!</h3>
+                    <h3 class="contact__title"><span class="section__kicker">COMMUNICATIONS // CHANNEL OPEN</span>Open comms channel</h3>
 
                     <div class="contact__info">
                         <div class="contact__card">
@@ -237,7 +263,7 @@
                             <h3 class="contact__card-title">LinkedIn</h3>
                             <span class="contact__card-data">realsahilthakur</span>
 
-                            <a href="https://www.linkedin.com/in/realsahilthakur/" target="_blank" class="contact__button">
+                            <a href="https://www.linkedin.com/in/realsahilthakur/" target="_blank" rel="noopener noreferrer" class="contact__button">
                                 OPEN UP <i class='bx bx-right-arrow-alt contact__button-icon'></i>
                             </a>
                         </div>
@@ -247,7 +273,7 @@
                             <h3 class="contact__card-title">Check my work at GitHub</h3>
                             <span class="contact__card-data">realsahilthakur</span>
 
-                            <a href="https://github.com/realsahilthakur" target="_blank" class="contact__button">
+                            <a href="https://github.com/realsahilthakur" target="_blank" rel="noopener noreferrer" class="contact__button">
                                 OPEN UP <i class='bx bx-right-arrow-alt contact__button-icon'></i>
                             </a>
                         </div>
@@ -260,19 +286,19 @@
     <!--=============== FOOTER ===============-->
     <footer class="footer">
         <div class="footer__container container">
-            <h1 class="footer__title">OKA BYE BYE...</h1>
+            <h1 class="footer__title">END OF TRANSMISSION</h1>
 
             <ul class="footer__social">
-                <a href="https://github.com/realsahilthakur" target="_blank" class="footer__social-link">
+                <a href="https://github.com/realsahilthakur" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer__social-link">
                     <i class='bx bxl-github'></i>
                 </a>
 
-                <a href="https://www.linkedin.com/in/realsahilthakur/" target="_blank" class="footer__social-link">
+                <a href="https://www.linkedin.com/in/realsahilthakur/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer__social-link">
                     <i class='bx bxl-linkedin'></i>
                 </a>
             </ul>
             <span class="footer__copy">
-                BE HAPPY
+                THANKS FOR VISITING // KEEP EXPLORING
             </span>
         </div>
     </footer>

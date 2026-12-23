@@ -7,28 +7,6 @@ function scrollHeader(){
 window.addEventListener('scroll', scrollHeader)
 
 
-/*=============== SERVICES MODAL ===============*/
-const modalViews = document.querySelectorAll('.services__modal'),
-      modalBtns = document.querySelectorAll('.services__button'),
-      modalClose = document.querySelectorAll('.services__modal-close')
-
-let modal = function(modalClick){
-    modalViews[modalClick].classList.add('active-modal')
-}
-
-modalBtns.forEach((mb, i) =>{
-    mb.addEventListener('click' , () =>{
-        modal(i)
-    })
-})
-
-modalClose.forEach((mc)=>{
-    mc.addEventListener('click',() =>{
-        modalViews.forEach((mv)=>{
-            mv.classList.remove('active-modal')
-        })
-    })
-})
 /*=============== MIXITUP FILTER PORTFOLIO ===============*/
 
 
@@ -65,15 +43,40 @@ function scrollActive(){
         const sectionHeight = current.offsetHeight,
               sectionTop = current.offsetTop - 58,
               sectionId = current.getAttribute('id')
+        const navLink = document.querySelector(`.nav__menu a[href="#${sectionId}"]`)
 
+        if (!navLink) return
         if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
-            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.add('active-link')
+            navLink.classList.add('active-link')
+            navLink.setAttribute('aria-current', 'location')
         }else{
-            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.remove('active-link')
+            navLink.classList.remove('active-link')
+            navLink.removeAttribute('aria-current')
         }
     })
 }
 window.addEventListener('scroll', scrollActive)
+scrollActive()
+
+/*=============== EXPLORATION PROGRESS ===============*/
+const progressTrack = document.querySelector('.exploration-progress')
+const progressFill = document.getElementById('exploration-progress')
+
+function updateExplorationProgress(){
+    if (!progressTrack || !progressFill) return
+
+    const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight
+    const progress = scrollableHeight > 0
+        ? Math.round((window.scrollY / scrollableHeight) * 100)
+        : 0
+
+    progressFill.style.width = `${progress}%`
+    progressTrack.setAttribute('aria-valuenow', String(progress))
+}
+
+window.addEventListener('scroll', updateExplorationProgress)
+window.addEventListener('resize', updateExplorationProgress)
+updateExplorationProgress()
 
 /*=============== LIGHT DARK THEME ===============*/ 
 
